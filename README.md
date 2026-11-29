@@ -1,6 +1,14 @@
-# 🤖 Smart AI Agents: Making AI Work for You
+# 🤖 Smart LLM Agents
 
-Hey there! 👋 Welcome to my project where I've built a framework for creating intelligent AI agents that can actually get things done. Think of it as giving AI the ability to think, plan, and execute tasks just like a human would, but with the speed and accuracy of a computer.
+An extension of [mpaepper/llm_agents](https://github.com/mpaepper/llm_agents) by Marc Päpper (MIT License), a small framework for building agents that are controlled by LLMs and use tools. The original ReAct-style agent loop, the `ChatLLM` wrapper and the Python REPL, Hacker News and search tools come from that project. This repository adds an asynchronous agent with memory and goal tracking, and a more capable tool layer (see [What I added](#-what-i-added)).
+
+## 🔧 What I added
+
+On top of the upstream code, I added and changed:
+- `llm_agents/advanced_agent.py`: an async `AdvancedAgent` with short-term and long-term memory, goal and sub-goal tracking, and a confidence estimate for each step
+- `llm_agents/tools/advanced_tool.py`: a tool base class with metadata, parameter validation, timeouts, execution logging and pre/post-processing hooks
+- `llm_agents/tools/enhanced_tool_manager.py`: tool chains and per-tool usage statistics
+- Changes to the agent loop, LLM wrapper and several tools (`agent.py`, `llm.py`, Python REPL, Hacker News, search)
 
 ## 🎯 What Can It Do?
 
@@ -104,11 +112,11 @@ I'd love your help in making this project even better! Here's how you can contri
 
 ## 📝 License
 
-This project is open source and free to use under the MIT License.
+This project is open source under the MIT License. The upstream code is copyright Marc Päpper; my additions are copyright Awais Asghar. Both notices are kept in [LICENSE](LICENSE).
 
 ## 👋 About Me
 
-Hi! I'm Awais Asghar, the creator of this project. I built this because I wanted to create something that makes AI more useful and accessible for everyone.
+Hi! I'm Awais Asghar. I adapted and extended the upstream project above to learn how tool-using agents work and to experiment with memory, goal tracking and tool management.
 
 You can find me on:
 - GitHub: [@owaisasghar](https://github.com/owaisasghar)
@@ -118,6 +126,7 @@ You can find me on:
 ## 🙏 Special Thanks
 
 This project wouldn't be possible without:
+- [mpaepper/llm_agents](https://github.com/mpaepper/llm_agents) by Marc Päpper, the project this one is built on
 - The inspiration from [LangChain](https://github.com/hwchase17/langchain)
 - [Sentence Transformers](https://github.com/UKPLab/sentence-transformers) for making semantic search possible
 - [Pydantic](https://github.com/pydantic/pydantic) for keeping everything organized
