@@ -78,4 +78,8 @@ env/
 venv/
 ENV/
 env.bak/
-venv.bak/
+venv.bak/myenv/
+venv/
+__pycache__/
+*.pyc
+.env
