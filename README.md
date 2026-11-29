@@ -26,8 +26,8 @@ Want to try it out? Here's how to get it running:
 
 ```bash
 # First, get the code
-git clone https://github.com/owaisasghar/llm-agents.git
-cd llm-agents
+git clone https://github.com/owaisasghar/smart-llm-agents.git
+cd smart-llm-agents
 
 # Set up your Python environment
 python -m venv venv
